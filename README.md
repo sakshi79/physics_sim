@@ -9,13 +9,12 @@ Writing both versions shows what a physics engine actually does for you: integra
 
 ## Demos
 
-### 1. Cannonball
-
-![Cannonball demo](cannonball.gif)
-
-### 2. Billiard
-
-![Billiard demo](billiard.gif)
+<table>
+<tr>
+<td align="center" width="50%"><img src="cannonball.gif" width="100%" alt="Cannonball simulation"><br><sub>Cannonball</sub></td>
+<td align="center" width="50%"><img src="billiard.gif" width="100%" alt="Billiard simulation"><br><sub>Billiard</sub></td>
+</tr>
+</table>
 
 ---
 
