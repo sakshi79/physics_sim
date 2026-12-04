@@ -5,12 +5,7 @@ Python implementations of simulations from Matthias Müller's [Ten Minute Physic
 - **From scratch:** the physics is implemented by hand with NumPy, and Pygame draws it.
 - **On a physics engine:** the same scene is rebuilt on [Pymunk](http://www.pymunk.org/) (Chipmunk2D).
 
-<table>
-<tr>
-<td align="center" width="50%"><img src="cannonball.gif" width="100%" alt="Cannonball simulation"><br><sub>Cannonball</sub></td>
-<td align="center" width="50%"><img src="billiard.gif" width="100%" alt="Billiard simulation"><br><sub>Billiard</sub></td>
-</tr>
-</table>
+Writing both versions shows what a physics engine actually does for you: integration, collision detection and contact resolution.
 
 ---
 
@@ -35,6 +30,16 @@ pip install numpy pygame pymunk
 | `D` | Enter physics debug mode | Pymunk versions |
 | `↑` / `↓` | Change the coefficient of restitution between the balls | Billiard |
 
+## Demos
+
+### 1. Cannonball
+
+![Cannonball demo](cannonball.gif)
+
+### 2. Billiard
+
+![Billiard demo](billiard.gif)
+
 ---
 
 ## Blog
@@ -43,4 +48,4 @@ I wrote a three-part series on simulating physics with Pymunk and Pygame on [Med
 
 ## Acknowledgements
 
-The simulations follow Matthias Müller's [Ten Minute Physics](http://matthiasmueller.info/tenMinutePhysics) tutorials; the Pymunk versions are my own rebuilds on a physics engine.
+The simulations follow Matthias Müller's [Ten Minute Physics](http://matthiasmueller.info/tenMinutePhysics) tutorials; the Python and Pymunk versions are my own rebuilds on a physics engine.
